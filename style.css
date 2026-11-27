@@ -1,0 +1,25 @@
+body {
+  background: #0d0221;
+  color: #e0e0e0;
+  font-family: "Courier New", monospace;
+  margin: 0;
+  padding: 30px;
+}
+h1, h2 {
+  color: #00f5d4;
+  text-shadow: 0 0 8px #00f5d4;
+}
+a {
+  color: #f15bb5;
+  text-decoration: none;
+}
+a:hover {
+  text-shadow: 0 0 8px #f15bb5;
+}
+.post {
+  border: 1px solid #f15bb5;
+  box-shadow: 0 0 10px #f15bb5;
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 700px;
+}
